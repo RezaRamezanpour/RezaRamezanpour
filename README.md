@@ -1,13 +1,13 @@
 # 👋 Hey, I’m Reza
 
-> Full-stack developer, Laravel artisan, JavaScript tinkerer, and caffeine-powered human.  
-> I build things for the web — sometimes they even work on the first try.
+> Full-stack developer, Laravel artisan, JavaScript tinkerer & somehow aispiring entrepreneur .  
+> I build things for the web mostly — sometimes they even work on the first try.
 
 ---
 
 ### 🧠 About Me
 - 💻 I’ve been writing code since the dinosaurs of PHP roamed the earth.  
-- 🛠  These days I dance between **Laravel**, **React**, **Next.js**, and **Docker**.  
+- 🛠  These days I dance between **Laravel**, **React**, **Next.js** and trees.  
 - ⚙️ I enjoy crafting fast systems, beautiful UIs, and APIs that don’t cry under load.  
 - 🌍 Founder of [IrDevs.com](https://irdevs.com) & co-founder of [Navardino.ir](https://navardino.ir).  
 - 🔥 Currently building **Anbarak**, a smart warehouse plugin for WooCommerce.  
@@ -15,8 +15,8 @@
 ---
 
 ### 🧩 My Stack
-`PHP` • `Laravel` • `JavaScript` • `Node.js` • `React` • `Next.js` •  
-`Vue` • `MySQL` • `MongoDB` • `Docker` • `TailwindCSS` • `Git` • `Nginx`
+`PHP` • `Laravel` • `JavaScript` • `Node.js` • `Express.js` • `React` • `Next.js` •  
+`Vue` • `MySQL` • `MongoDB` • `Docker` • `TailwindCSS` • `Git` • `Nginx` • `Websocket` • `Wordpress`
 
 ---
 
